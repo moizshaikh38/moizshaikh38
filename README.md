@@ -10,14 +10,30 @@
 
 ## About
 
-<img align="right" src="assets/about.svg" alt="About Moiz" width="42%" />
+<div align="right">
+
+  <img
+
+    src="assets/moiz-profile.webp"
+
+    alt="Moiz Shaikh"
+
+    width="300"
+
+  />
+
+</div>
 
 I'm a developer focused on turning practical problems into polished, production-minded software.
 
 - Building **VireoClip**, an AI-powered video clipping platform.
+
 - Working across frontend, backend, APIs, databases, and deployment.
+
 - Interested in AI systems, creator tools, automation, and SaaS products.
+
 - Building through **Vertex Digitals** since January 2025.
+
 - Always learning, shipping, testing, and improving.
 
 <br clear="right" />
