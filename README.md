@@ -123,4 +123,4 @@
   </picture>
 </p>
 
-<sub align="center">Every card above is an animated SVG built from squares. Stats, languages and the contribution graph refresh themselves daily via GitHub Actions (<code>scripts/update_stats.py</code>).</sub>
+<sub align="center">Every card above is an animated SVG built from squares. Stats, languages and the contribution graph are generated from live GitHub data by <code>scripts/update_stats.py</code>.</sub>

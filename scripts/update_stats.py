@@ -84,7 +84,7 @@ def main():
                  (public, "public repos", "+ private flagship", min(1, public / 20))]
         body = (f'<text x="36" y="46" font-size="23" font-weight="800">Stats</text>'
                 f'<text x="884" y="46" font-size="13" fill="{t["mut"]}" text-anchor="end">'
-                f'real GitHub numbers · auto-updated daily</text>')
+                f'real GitHub numbers · refreshed by script</text>')
         for i, (val, label, sub, frac) in enumerate(stats):
             x = 36 + i * 218
             body += (f'<g class="fu" style="animation-delay:{i*.15:.2f}s">'
