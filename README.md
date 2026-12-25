@@ -1,26 +1,9 @@
 <div align="center">
-
-  <img src="assets/moiz-profile.webp" alt="Moiz Shaikh" width="190" style="border-radius: 50%;" />
-
-  <h1>Moiz Shaikh</h1>
-  <h3>Full-Stack Developer · AI Product Builder · Founder, Vertex Digitals</h3>
-
-  <p>
-    I build thoughtful digital products — from AI-powered video workflows to real-world platforms and SaaS tools.
-  </p>
-
-  <p>
-    <a href="https://vireoclip.com"><strong>Building VireoClip</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://moiz-shaikh-portfolio-msdigitals-projects.vercel.app/">Portfolio</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/moizshaikh38">GitHub</a>
-    &nbsp;·&nbsp;
-    <a href="https://www.instagram.com/vireoclip/">Instagram</a>
-  </p>
-
-  <img src="assets/header.svg" alt="Moiz Shaikh — Full-stack developer building AI video tools and SaaS products" width="100%" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+    <img src="assets/header.svg" alt="Moiz Shaikh — Full-Stack Developer, AI Product Builder, Founder of Vertex Digitals" width="100%" />
+  </picture>
 </div>
 
 ---
