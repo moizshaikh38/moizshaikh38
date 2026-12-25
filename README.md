@@ -26,7 +26,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-    <img src="assets/stats.svg" alt="Stats: 350 contributions in the last year, 45 active days, 13 day longest streak, 10 public repos. Auto-updated daily." width="100%">
+    <img src="assets/stats.svg" alt="Stats: 351 contributions in the last year, 45 active days, 13 day longest streak, 10 public repos. Auto-updated daily." width="100%">
   </picture>
 </p>
 
@@ -34,7 +34,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/contributions.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg">
-    <img src="assets/contributions.svg" alt="Real contribution graph: 350 contributions in the last year." width="100%">
+    <img src="assets/contributions.svg" alt="Real contribution graph: 351 contributions in the last year." width="100%">
   </picture>
 </p>
 
