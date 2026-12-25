@@ -1,126 +1,109 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img src="assets/header.svg" alt="Moiz Shaikh — full-stack developer. AI video tools, ride-sharing, retail software." width="100%">
-  </picture>
-</p>
+<div align="center">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/about.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
-    <img src="assets/about.svg" alt="About Moiz, git log style: builds web and mobile end to end, Vertex Digitals since January 2025, Stanford Online IoT, now building VireoClip, open to roles." width="100%">
-  </picture>
-</p>
+  <img src="assets/moiz-profile.webp" alt="Moiz Shaikh" width="190" style="border-radius: 50%;" />
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-    <img src="assets/stack.svg" alt="Stack: React, Next.js, TypeScript, Tailwind, React Native, Expo, Node.js, Express, Socket.IO, MongoDB, PostgreSQL, Prisma, FFmpeg, AI APIs, Razorpay, Paddle, Vercel, Cloudflare R2." width="100%">
-  </picture>
-</p>
+  <h1>Moiz Shaikh</h1>
+  <h3>Full-Stack Developer · AI Product Builder · Founder, Vertex Digitals</h3>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-    <img src="assets/stats.svg" alt="Stats: 351 contributions in the last year, 45 active days, 13 day longest streak, 10 public repos. Auto-updated daily." width="100%">
-  </picture>
-</p>
+  <p>
+    I build thoughtful digital products — from AI-powered video workflows to real-world platforms and SaaS tools.
+  </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg">
-    <img src="assets/contributions.svg" alt="Real contribution graph: 351 contributions in the last year." width="100%">
-  </picture>
-</p>
+  <p>
+    <a href="https://vireoclip.com"><strong>Building VireoClip</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://moiz-shaikh-portfolio-msdigitals-projects.vercel.app/">Portfolio</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/moizshaikh38">GitHub</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.instagram.com/vireoclip/">Instagram</a>
+  </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/languages.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
-    <img src="assets/languages.svg" alt="Languages by primary language across public repos: HTML 50%, TypeScript 38%, JavaScript 12%." width="100%">
-  </picture>
-</p>
+  <img src="assets/header.svg" alt="Moiz Shaikh — Full-stack developer building AI video tools and SaaS products" width="100%" />
 
-## Projects
+</div>
 
-<p align="center">
-  <a href="https://vireoclip.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-0.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-0-light.svg">
-    <img src="assets/project-0.svg" alt="VireoClip — AI clipping: one video in, publish-ready clips out." width="49%">
-  </picture></a>
-  <a href="https://github.com/moizshaikh38/ridezy"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-1.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg">
-    <img src="assets/project-1.svg" alt="Ridezy — ride-sharing for Karjat-Khalapur." width="49%">
-  </picture></a>
-</p>
+---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-2.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg">
-    <img src="assets/project-2.svg" alt="KaratFlow — jewellery retail software." width="49%">
-  </picture>
-  <a href="https://github.com/moizshaikh38/karjat-properties"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-3.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg">
-    <img src="assets/project-3.svg" alt="Karjat Properties — property listings platform." width="49%">
-  </picture></a>
-</p>
+## About
 
-<p align="center">
-  <a href="https://github.com/moizshaikh38/nandibaag-pms"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-4.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg">
-    <img src="assets/project-4.svg" alt="Nandibaag PMS — property management with bot." width="49%">
-  </picture></a>
-  <a href="https://github.com/moizshaikh38/meherclinical-lab"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-5.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-5-light.svg">
-    <img src="assets/project-5.svg" alt="Meher Clinical Lab — clinical lab software." width="49%">
-  </picture></a>
-</p>
+<img align="right" src="assets/about.svg" alt="About Moiz" width="42%" />
 
-## Links
+I'm a developer focused on turning practical problems into polished, production-minded software.
 
-<p align="center">
-  <a href="https://moiz-shaikh-portfolio-msdigitals-projects.vercel.app/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/link-0.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/link-0-light.svg">
-    <img src="assets/link-0.svg" alt="Portfolio — multi-agent build, live on Vercel." width="49%">
-  </picture></a>
-  <a href="https://moiz-shaikh-portfolio-paint-msdigitals-projects.vercel.app/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/link-1.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/link-1-light.svg">
-    <img src="assets/link-1.svg" alt="Paint portfolio — brush-built, live on Vercel." width="49%">
-  </picture></a>
-</p>
+- Building **VireoClip**, an AI-powered video clipping platform.
+- Working across frontend, backend, APIs, databases, and deployment.
+- Interested in AI systems, creator tools, automation, and SaaS products.
+- Building through **Vertex Digitals** since January 2025.
+- Always learning, shipping, testing, and improving.
 
-<p align="center">
-  <a href="https://vireoclip.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/link-2.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/link-2-light.svg">
-    <img src="assets/link-2.svg" alt="VireoClip — vireoclip.com, AI clipping." width="49%">
-  </picture></a>
-  <a href="https://www.instagram.com/vireoclip/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/link-3.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/link-3-light.svg">
-    <img src="assets/link-3.svg" alt="Instagram — @vireoclip, build in public." width="49%">
-  </picture></a>
-</p>
+<br clear="right" />
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-    <img src="assets/footer.svg" alt="git push origin main — everything up to date." width="100%">
-  </picture>
-</p>
+## What I work with
 
-<sub align="center">Every card above is an animated SVG built from squares. Stats, languages and the contribution graph are generated from live GitHub data by <code>scripts/update_stats.py</code>.</sub>
+<div align="center">
+  <img src="assets/stack.svg" alt="Technology stack" width="100%" />
+</div>
+
+**Core areas:** Full-stack web development · AI integrations · Video processing · SaaS architecture · Real-time applications · Product engineering
+
+## Featured projects
+
+<div align="center">
+
+  <a href="https://vireoclip.com">
+    <img src="assets/project-0.svg" alt="VireoClip — AI clipping platform" width="49%" />
+  </a>
+  <a href="https://github.com/moizshaikh38/ridezy">
+    <img src="assets/project-1.svg" alt="Ridezy — ride-sharing platform" width="49%" />
+  </a>
+
+  <img src="assets/project-2.svg" alt="KaratFlow — jewellery retail software" width="49%" />
+  <a href="https://github.com/moizshaikh38/karjat-properties">
+    <img src="assets/project-3.svg" alt="Karjat Properties — property listings platform" width="49%" />
+  </a>
+
+  <a href="https://github.com/moizshaikh38/nandibaag-pms">
+    <img src="assets/project-4.svg" alt="Nandibaag PMS — property management system" width="49%" />
+  </a>
+  <a href="https://github.com/moizshaikh38/meherclinical-lab">
+    <img src="assets/project-5.svg" alt="Meher Clinical Lab — clinical laboratory software" width="49%" />
+  </a>
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+  <img src="assets/stats.svg" alt="GitHub contribution statistics" width="49%" />
+  <img src="assets/languages.svg" alt="Languages used across public repositories" width="49%" />
+  <img src="assets/contributions.svg" alt="GitHub contribution graph" width="100%" />
+</div>
+
+## Find me online
+
+<div align="center">
+
+  <a href="https://moiz-shaikh-portfolio-msdigitals-projects.vercel.app/">
+    <img src="assets/link-0.svg" alt="Main portfolio" width="49%" />
+  </a>
+  <a href="https://moiz-shaikh-portfolio-paint-msdigitals-projects.vercel.app/">
+    <img src="assets/link-1.svg" alt="Creative portfolio" width="49%" />
+  </a>
+
+  <a href="https://vireoclip.com">
+    <img src="assets/link-2.svg" alt="VireoClip website" width="49%" />
+  </a>
+  <a href="https://www.instagram.com/vireoclip/">
+    <img src="assets/link-3.svg" alt="VireoClip Instagram" width="49%" />
+  </a>
+
+</div>
+
+---
+
+<div align="center">
+  <img src="assets/footer.svg" alt="Keep building. Keep shipping." width="100%" />
+  <sub>Designed with care · Built with curiosity · Shipped one commit at a time.</sub>
+</div>
+
