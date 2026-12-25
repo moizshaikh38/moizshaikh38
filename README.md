@@ -10,19 +10,7 @@
 
 ## About
 
-<div align="right">
-
-  <img
-
-    src="assets/moiz-profile.webp"
-
-    alt="Moiz Shaikh"
-
-    width="300"
-
-  />
-
-</div>
+<img align="right" src="assets/moiz-profile.webp" alt="Moiz Shaikh" width="300" />
 
 I'm a developer focused on turning practical problems into polished, production-minded software.
 
