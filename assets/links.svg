@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="124" viewBox="0 0 900 124" role="img" aria-label="Links">
+<style>
+text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#e6edf3}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.25)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes drop{0%{opacity:0;transform:translateY(-18px)}70%{opacity:1;transform:translateY(3px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+.sq{transform-origin:center;transform-box:fill-box;animation:pop .5s both}
+.fd{animation:fade .8s both} .dr{animation:drop .6s both} .bl{animation:blink 1.2s infinite}
+</style>
+<rect width="900" height="124" rx="14" fill="#0d1117"/>
+<rect x="1" y="1" width="898" height="122" rx="13" fill="none" stroke="#30363d"/>
+<g class="dr" style="animation-delay:0.00s"><rect x="24" y="24" width="268" height="76" rx="14" fill="#161b22" stroke="#30363d"/><rect x="44" y="44" width="16" height="16" rx="4" fill="#39d353"/><text x="74" y="58" font-size="19" font-weight="700">Portfolio</text><text x="74" y="82" font-size="13" fill="#8b949e">moiz-shaikh-portfolio…vercel.app</text></g><g class="dr" style="animation-delay:0.15s"><rect x="316" y="24" width="268" height="76" rx="14" fill="#161b22" stroke="#30363d"/><rect x="336" y="44" width="16" height="16" rx="4" fill="#ff3b30"/><text x="366" y="58" font-size="19" font-weight="700">VireoClip</text><text x="366" y="82" font-size="13" fill="#8b949e">vireoclip.com</text></g><g class="dr" style="animation-delay:0.30s"><rect x="608" y="24" width="268" height="76" rx="14" fill="#161b22" stroke="#30363d"/><rect x="628" y="44" width="16" height="16" rx="4" fill="#e6edf3"/><text x="658" y="58" font-size="19" font-weight="700">GitHub</text><text x="658" y="82" font-size="13" fill="#8b949e">@moizshaikh38</text></g></svg>

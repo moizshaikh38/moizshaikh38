@@ -1,23 +1,29 @@
-<p align="center"><img src="assets/banner.svg" alt="Moiz Shaikh - Full-stack developer. AI video, mobility, retail software." width="100%"></p>
+<p align="center"><img src="assets/header.svg" alt="Moiz Shaikh — full-stack developer. AI video tools, ride-sharing, retail software." width="100%"></p>
 
-## About
+<p align="center"><img src="assets/about.svg" alt="About Moiz, git log style: builds web and mobile end to end, Vertex Digitals since January 2025, Stanford Online IoT, open to roles." width="100%"></p>
 
-I'm a full-stack developer who builds web and mobile products end to end: React and Next.js on the front, Node.js and TypeScript on the back, MongoDB and PostgreSQL for data.
+<p align="center"><img src="assets/stack.svg" alt="Stack: React, Next.js, TypeScript, Node.js, Express, React Native, Expo, MongoDB, PostgreSQL, Prisma, Socket.IO, FFmpeg, Tailwind, Vite, Razorpay, Vercel." width="100%"></p>
 
-Since January 2025 I have been building full-stack and AI products for real businesses at Vertex Digitals. Recent work covers AI video tooling (transcription, clipping and rendering), a ride-sharing app in React Native and retail software for jewellers.
+<p align="center"><img src="assets/stats.svg" alt="Stats: 10 public repos, 1 star, 6 flagship projects, 3 primary languages." width="100%"></p>
 
-**Open to** paid internships and part-time or full-time roles, remote included.
+<p align="center"><img src="assets/languages.svg" alt="Languages by primary language across repos: TypeScript 45%, HTML 45%, JavaScript 10%." width="100%"></p>
 
-I also completed Stanford Online's Introduction to Internet of Things course.
+<p align="center"><img src="assets/streak.svg" alt="Building since 2023." width="100%"></p>
 
 ## Projects
 
-<a href="https://github.com/moizshaikh38/ai-video-content-generator"><img src="assets/card-ai-video.svg" alt="VireoClip: web app and Node.js backend that turn one video into short clips" width="100%"></a>
+<p align="center">
+<a href="https://vireoclip.com"><img src="assets/project-0.svg" alt="VireoClip — AI clipping: one video in, publish-ready clips out." width="49%"></a>
+<a href="https://github.com/moizshaikh38/ridezy"><img src="assets/project-1.svg" alt="Ridezy — ride-sharing for Karjat-Khalapur." width="49%"></a>
+</p>
 
-<a href="https://github.com/moizshaikh38/ridezy"><img src="assets/card-ridezy.svg" alt="Ridezy: ride-sharing app for the Karjat-Khalapur region" width="100%"></a>
+<p align="center">
+<img src="assets/project-2.svg" alt="KaratFlow — jewellery retail software." width="49%">
+<a href="https://github.com/moizshaikh38/karjat-properties"><img src="assets/project-3.svg" alt="Karjat Properties — property listings platform." width="49%"></a>
+</p>
 
-<img src="assets/card-karatflow.svg" alt="KaratFlow: jewellery retail management web app, private repository" width="100%">
+<p align="center">
+<a href="https://moiz-shaikh-portfolio-msdigitals-projects.vercel.app/"><img src="assets/links.svg" alt="Links: portfolio, VireoClip, GitHub." width="100%"></a>
+</p>
 
-## Tech stack
-
-<img src="assets/stack.svg" alt="Tech stack: frontend React, Next.js, Vite, Tailwind CSS; mobile React Native, Expo; backend Node.js, Express, Socket.IO; data MongoDB, Prisma; media FFmpeg; language TypeScript" width="100%">
+<p align="center"><img src="assets/footer.svg" alt="git push origin main — everything up to date." width="100%"></p>
